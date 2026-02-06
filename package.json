@@ -1,0 +1,15 @@
+{
+  "name": "base-vite-browser-extension",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch --config vite.config.js",
+    "build": "vite build --config vite.config.js",
+    "preview": "vite preview --config vite.config.js"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.36",
+    "vite": "^7.3.1"
+  }
+}
